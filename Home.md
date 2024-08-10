@@ -19,7 +19,7 @@ sections of the Guidelines:
 
 1. SigiDoc's Metadata
 
-2. Transcription Guidelines: Leidenisation
+2. [Transcription Guidelines: Leidenisation](https://github.com/SigiDoc/Guidelines/wiki/2.-Transcription-Guidelines:-Leidenisation)
 
 3. Commentary and Documentary Sections
 
