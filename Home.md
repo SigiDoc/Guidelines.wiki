@@ -21,7 +21,7 @@ sections of the Guidelines:
 
 2. [Transcription Guidelines: Leidenisation](https://github.com/SigiDoc/Guidelines/wiki/2.-Transcription-Guidelines:-Leidenisation)
 
-3. Commentary and Documentary Sections
+3. [Commentary and Documentary Sections](https://github.com/SigiDoc/Guidelines/wiki/3.-Commentary-and-Documentary-Sections)
 
 4. [Indexing](https://github.com/SigiDoc/Guidelines/wiki/4.-Indexing)
 
