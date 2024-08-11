@@ -27,7 +27,7 @@ sections of the Guidelines:
 
 5. [Controlled vocabularies](https://github.com/SigiDoc/Guidelines/wiki/5.-Controlled-vocabularies)
 
-6. Attributes and values
+6. [Attributes and values](https://github.com/SigiDoc/Guidelines/wiki/6.-Attributes-and-Values)
 
 ##### How to cite these Guidelines:
 
