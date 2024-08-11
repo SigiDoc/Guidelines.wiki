@@ -25,9 +25,9 @@ sections of the Guidelines:
 
 4. [Indexing](https://github.com/SigiDoc/Guidelines/wiki/4.-Indexing)
 
-5. [Controlled vocabularies](https://github.com/SigiDoc/EFES-SigiDoc/wiki/Controlled-vocabularies#controlled-vocabularies-in-sigidoc-editions)
+5. [Controlled vocabularies](https://github.com/SigiDoc/Guidelines/wiki/5.-Controlled-vocabularies)
 
-6. [Attributes and values](https://github.com/SigiDoc/EFES-SigiDoc/wiki/Attributes-and-values)
+6. Attributes and values
 
 ##### How to cite these Guidelines:
 
