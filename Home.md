@@ -32,9 +32,7 @@ sections of the Guidelines:
 ##### How to cite these Guidelines:
 
 Alessio Sopracasa, Martina Filosa *et al.* (2024), *SigiDoc Guidelines:
-Byzantine Seals in TEI-XML (version 2.0)*. Available:
-<a href="http://sigidoc.huma-num.fr/"
-target="_blank">http://sigidoc.huma-num.fr/</a>.
+Byzantine Seals in TEI-XML (version 2.0)*. Available: https://github.com/SigiDoc/Guidelines/wiki.
 
 ##### Responsibility for this page
 
