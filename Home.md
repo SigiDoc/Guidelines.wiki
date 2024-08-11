@@ -17,7 +17,7 @@ sections of the Guidelines:
 
 ## List of Guidelines
 
-1. Metadata
+1. [Metadata](https://github.com/SigiDoc/Guidelines/wiki/1.-Metadata)
 
 2. [Transcription Guidelines: Leidenisation](https://github.com/SigiDoc/Guidelines/wiki/2.-Transcription-Guidelines:-Leidenisation)
 
