@@ -109,11 +109,11 @@ team members listed below:
 
 -   [Jan Bigalke](https://cceh.uni-koeln.de/personen/jan-bigalke/)
 -   [Jonathan Blumtritt](https://cceh.uni-koeln.de/personen/jonathan-blumtritt/)
--   [Maria Teresa Catalano](https://ifa.phil-fak.uni-koeln.de/mitarbeiterinnen/nach-abteilungen-einrichtungen/byzantinistik-und-neugriechische-philologie/mitarbeiterinnen/catalano)
+-   [Maria Teresa Catalano](https://ifa.phil-fak.uni-koeln.de/mitarbeiterinnen/nach-abteilungen-einrichtungen/byzantinistik-und-neugriechische-philologie/catalano)
 -   [Sviatoslav Drach](https://cceh.uni-koeln.de/personen/sviatoslav-drach/)
--   [Sofia Efthymoglou](https://ifa.phil-fak.uni-koeln.de/mitarbeiterinnen/nach-abteilungen-einrichtungen/byzantinistik-und-neugriechische-philologie/mitarbeiter/efthymoglou)
--   [Pia Tabea Charlene Evening](https://ifa.phil-fak.uni-koeln.de/mitarbeiterinnen/nach-abteilungen-einrichtungen/byzantinistik-und-neugriechische-philologie/mitarbeiter/evening)
--   [Martina Filosa](https://ifa.phil-fak.uni-koeln.de/mitarbeiterinnen/nach-abteilungen-einrichtungen/byzantinistik-und-neugriechische-philologie/mitarbeiterinnen/filosa)
+-   [Sofia Efthymoglou](https://ifa.phil-fak.uni-koeln.de/mitarbeiterinnen/nach-abteilungen-einrichtungen/byzantinistik-und-neugriechische-philologie/efthymoglou)
+-   [Pia Tabea Charlene Evening](https://ifa.phil-fak.uni-koeln.de/mitarbeiterinnen/nach-abteilungen-einrichtungen/byzantinistik-und-neugriechische-philologie/evening)
+-   [Martina Filosa](https://ifa.phil-fak.uni-koeln.de/mitarbeiterinnen/nach-abteilungen-einrichtungen/byzantinistik-und-neugriechische-philologie/filosa)
 -   [Benedikte Löbbert](https://cceh.uni-koeln.de/personen/benedikte-loebbert/)
 -   [Marcel Schaeben](https://cceh.uni-koeln.de/personen/marcel-schaeben/)
 
