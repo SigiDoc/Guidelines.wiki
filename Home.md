@@ -101,9 +101,9 @@ The project members are:
 
 #### **French team:**
 
--   [Numa Buchs](https://www.orient-mediterranee.com/member/buchs-numa/), 2022-2024
+-   [Numa Buchs](https://www.orient-mediterranee.com/member/buchs-numa/)
 -   [Jean-Claude Cheynet](https://www.orient-mediterranee.com/member/cheynet-jean/)
--   [Sima Meziridou](https://www.orient-mediterranee.com/member/meziridou-sima/), 2022-2024
+-   [Sima Meziridou](https://www.orient-mediterranee.com/member/meziridou-sima/)
 -   [Vivien Prigent](https://www.orient-mediterranee.com/member/prigent-vivien/)
 
 #### **German team:**
