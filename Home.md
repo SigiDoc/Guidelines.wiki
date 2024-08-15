@@ -88,9 +88,10 @@ designed for sigillographers.
 ### DigiByzSeal
 
 The current and future developments of SigiDoc are now carried out in
-the framework of the project *Unlocking the Hidden Value of Seals: New
-Methodologies for Historical Research in Byzantine Studies* ([DigiByzSeal](https://ifa.phil-fak.uni-koeln.de/forschung/byzantinistik-und-neugriechische-philologie-forschung/drittmittel-projekte/digibyzseal)), with the active cooperation of all
-team members listed below:
+the framework of the French-German project *Unlocking the Hidden Value of Seals: New
+Methodologies for Historical Research in Byzantine Studies* ([DigiByzSeal](https://ifa.phil-fak.uni-koeln.de/forschung/byzantinistik-und-neugriechische-philologie-forschung/drittmittel-projekte/digibyzseal)), jointy funded by the [Agence Nationale de la Recherche](https://anr.fr/Project-ANR-21-FRAL-0008) and the [Deutsche Forschungsgemeinschaft](https://gepris.dfg.de/gepris/projekt/469385434) and involving the [Monde byzantin](https://www.orient-mediterranee.com/program/reveler-le-potentiel-meconnu-des-sceaux-nouvelles-methodologies-pour-la-recherche-historique-dans-le-domaine-des-etudes-byzantines/) team of the Centre National de la Recherche Scientifique-CNRS (Paris), the [Department of Byzantine Studies and Modern Greek Philology ](https://ifa.phil-fak.uni-koeln.de/en/forschung/byzantinistik-und-neugriechische-philologie-forschung/drittmittel-projekte/digibyzseal)of the University of Cologne and the [Cologne Center for eHumanities](https://cceh.uni-koeln.de/portfolio/seals-byzantine-studies/) of the University of Cologne.
+
+The project members are:
 
 #### **Principal investigators:**
 
@@ -100,9 +101,9 @@ team members listed below:
 
 #### **French team:**
 
--   [Numa Buchs](https://www.orient-mediterranee.com/member/buchs-numa/)
+-   [Numa Buchs](https://www.orient-mediterranee.com/member/buchs-numa/), 2022-2024
 -   [Jean-Claude Cheynet](https://www.orient-mediterranee.com/member/cheynet-jean/)
--   [Sima Meziridou](https://www.orient-mediterranee.com/member/meziridou-sima/)
+-   [Sima Meziridou](https://www.orient-mediterranee.com/member/meziridou-sima/), 2022-2024
 -   [Vivien Prigent](https://www.orient-mediterranee.com/member/prigent-vivien/)
 
 #### **German team:**
