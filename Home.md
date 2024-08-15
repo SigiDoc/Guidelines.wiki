@@ -95,15 +95,15 @@ team members listed below:
 #### **Principal investigators:**
 
 -   [Claes Neuefeind](https://cceh.uni-koeln.de/personen/claes-neuefeind/) (Universität zu Köln)
--   [Claudia Sode](https://ifa.phil-fak.uni-koeln.de/mitarbeiterinnen/nach-abteilungen-einrichtungen/byzantinistik-und-neugriechische-philologie/mitarbeiter/sode) (Universität zu Köln)
+-   [Claudia Sode](https://ifa.phil-fak.uni-koeln.de/mitarbeiterinnen/nach-abteilungen-einrichtungen/byzantinistik-und-neugriechische-philologie/sode) (Universität zu Köln)
 -   [Alessio Sopracasa](https://cv.hal.science/alessio-sopracasa) (Sorbonne Université - CNRS UMR 8167)
 
 #### **French team:**
 
--   [Numa Buchs](https://www.orient-mediterranee.com/member/buchs-numa/) (page under construction)
+-   [Numa Buchs](https://www.orient-mediterranee.com/member/buchs-numa/)
 -   [Jean-Claude Cheynet](https://www.orient-mediterranee.com/member/cheynet-jean/)
--   [Sima Meziridou](https://www.orient-mediterranee.com/member/meziridou-sima/) (page under construction)
--   [Vivien Prigent](https://www.orient-mediterranee.com/member/prigent-vivien/) (page under construction)
+-   [Sima Meziridou](https://www.orient-mediterranee.com/member/meziridou-sima/)
+-   [Vivien Prigent](https://www.orient-mediterranee.com/member/prigent-vivien/)
 
 #### **German team:**
 
