@@ -29,6 +29,8 @@ sections of the Guidelines:
 
 6. [Attributes and values](https://github.com/SigiDoc/Guidelines/wiki/6.-Attributes-and-Values)
 
+7. Images
+
 <!-- -->
 
 ##### How to cite these Guidelines:
