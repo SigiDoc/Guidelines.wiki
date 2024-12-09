@@ -58,8 +58,8 @@ the markup protocols which had been created for inscriptions
 later modified for the publication of coins
 ([Nomisma](http://nomisma.org/)). Professor
 Charlotte Roueché and her colleagues were using EpiDoc for inscriptions,
-and she and Professor Jean-Claude Cheynet attempted to get funding to
-extend the work to seals; but this was only successful in 2015, in the
+and the attempts to get funding to
+extend the work to seals were only successful in 2015, in the
 framework of a Marie Curie fellowship at King's College London
 ([Digiseal](https://cordis.europa.eu/project/rcn/195119/factsheet/en)), where Dr Alessio Sopracasa worked under
 the supervision of Prof. Roueché and Dr. Gabriel Bodard, one of the main
