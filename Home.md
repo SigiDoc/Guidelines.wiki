@@ -1,6 +1,6 @@
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/) 
 
-# Byzantine Seals in TEI-XML: the SigiDoc Guidelines 2.0 (under construction)
+# Byzantine Seals in TEI-XML: the SigiDoc Guidelines 2.0
 
 SigiDoc is a data model for the scholarly edition of Byzantine seals in
 TEI-XML, largely based on the experience gained by EpiDoc for
